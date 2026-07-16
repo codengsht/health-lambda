@@ -1,0 +1,8 @@
+# Build artifacts
+/bootstrap
+/dist/
+*.zip
+
+# Test / coverage output
+*.out
+coverage.txt
